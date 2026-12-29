@@ -67,6 +67,8 @@ recovering on a real 10 TB block device → byte-level `md5sum` match.
     └── ...                           # t1–t6, tdedup, tpar, etc.
 ```
 
+For a worked example in Chinese, see the [ext4 deletion and recovery experiment](https://zorrozou.online/posts/030-ext4/) and the [test-image guide to journal recovery and byte verification](https://zorrozou.online/projects/ext4recover/).
+
 ## Build
 
 ```bash
